@@ -56,3 +56,34 @@
 
 ***
 ### HTML Paragraphs
+* A paragraph always starts on a new line, and is usually a block of text.
+* A paragraph always starts on a new line, and browsers automatically add some white space (a margin) before and after a paragraph.
+* `<p>`	Defines a paragraph
+* `<hr>` Defines a thematic change in the content
+* `<br>` Inserts a single line break
+* `<pre>` Defines pre-formatted text
+
+***
+### HTML Styles
+* Use the style attribute for styling HTML elements
+* Use background-color for background color
+* Use color for text colors
+* Use font-family for text fonts
+* Use font-size for text sizes
+* Use text-align for text alignment
+
+***
+### HTML Text Formatting
+* `<b>` - Bold text
+* `<strong>` - Important text
+* `<i>` - Italic text
+* `<em>` - Emphasized text
+* `<mark>` - Marked text
+* `<small>` - Smaller text
+* `<del>` - Deleted text
+* `<ins>` - Inserted text
+* `<sub>` - Subscript text
+* `<sup>` - Superscript text
+
+***
+### HTML Quotation and Citation Elements

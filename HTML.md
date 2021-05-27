@@ -1,5 +1,3 @@
-# HTML
-
 ### Introduction:
 * hyper text markup language used to build websites
 
@@ -87,3 +85,68 @@
 
 ***
 ### HTML Quotation and Citation Elements
+* `<abbr>`	Defines an abbreviation or acronym
+
+> `<p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>`
+* `<address>`	Defines contact information for the author/owner of a document
+
+> `<address>`
+> `Written by John Doe.<br>`
+> `Visit us at:<br>`
+> `Example.com<br>`
+> `Box 564, Disneyland<br>`
+> `USA`
+> `</address>`
+* `<bdo>`       Defines the text direction
+
+> `<bdo dir="rtl">This text will be written from right to left</bdo>`
+* `<blockquote>`Defines a section that is quoted from another source
+
+> `<blockquote cite="http://www.worldwildlife.org/who/index.html">`
+> `For 50 years, WWF has been protecting the future of nature.`
+> `The world's leading conservation organization,`
+> `WWF works in 100 countries and is supported by`
+> `1.2 million members in the United States and`
+> `close to 5 million globally.`
+> `</blockquote>`
+* `<cite>`	Defines the title of a work
+
+> `<p><cite>The Scream</cite> by Edvard Munch. Painted in 1893.</p>`
+* `<q>`	        Defines a short inline quotation
+
+> `<p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p>`
+
+***
+### HTML Comments
+* HTML comments are not displayed in the browser, but they can help document your HTML source code.
+`<!-- Write your comments here -->`
+
+***
+### HTML Colors
+* HTML colors are specified with predefined color names, or with RGB, HEX, HSL, RGBA, or HSLA values.
+* An RGB color value represents RED, GREEN, and BLUE light sources.
+* An RGBA color value is an extension of RGB with an Alpha channel (opacity).
+* A hexadecimal color is specified with: #RRGGBB, where the RR (red), GG (green) and BB (blue) hexadecimal integers specify the components of the color.
+* HSL stands for hue, saturation, and lightness.
+* HSLA color values are an extension of HSL with an Alpha channel (opacity).
+
+***
+### HTML Styles - CSS
+* CSS stands for Cascading Style Sheets.
+* Inline - by using the style attribute inside HTML elements
+* Internal - by using a style element in the <head> section
+* External - by using a link element to link to an external CSS file
+
+***
+### HTML Links
+* HTML links are hyperlinks.
+* You can click on a link and jump to another document.
+* An unvisited link is underlined and blue
+* A visited link is underlined and purple
+* An active link is underlined and red
+* The target attribute specifies where to open the linked document.
+* The target attribute can have one of the following values:
+   1. _self - Default. Opens the document in the same window/tab as it was clicked_
+   1. _blank - Opens the document in a new window or tab_
+   1. _parent - Opens the document in the parent frame_
+   1. _top - Opens the document in the full body of the window_

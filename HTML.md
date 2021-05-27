@@ -152,3 +152,109 @@
    1. _top - Opens the document in the full body of the window_
 * Use the `<img>` element (inside `<a>`) to use an image as a link
 * Use the mailto: scheme inside the href attribute to create a link that opens the user's email program
+
+***
+### HTML Images
+* Use the HTML `<img>` element to define an image
+* Use the HTML src attribute to define the URL of the image
+* Use the HTML alt attribute to define an alternate text for an image, if it cannot be displayed
+* Use the HTML width and height attributes or the CSS width and height properties to define the size of the image
+* Use the CSS float property to let the image float to the left or to the right
+* Use the HTML <map> element to define an image map
+* Use the HTML <area> element to define the clickable areas in the image map
+* Use the HTML usemap attribute of the <img> element to point to an image map
+
+> `<img src="workplace.jpg" alt="Workplace" usemap="#workmap">`
+
+> `<map name="workmap">`
+
+>   `<area shape="rect" coords="34,44,270,350" alt="Computer" href="computer.htm">`
+
+>   `<area shape="rect" coords="290,172,333,250" alt="Phone" href="phone.htm">`
+
+>   `<area shape="circle" coords="337,300,44" alt="Coffee" href="coffee.htm">`
+
+> `</map>`
+* The HTML `<picture>` element allows you to display different pictures for different devices or screen sizes.
+
+> `<picture>`
+
+>   `<source media="(min-width: 650px)" srcset="img_food.jpg">`
+
+>   `<source media="(min-width: 465px)" srcset="img_car.jpg">`
+
+>   `<img src="img_girl.jpg">`
+
+> `</picture>`
+
+***
+### HTML Tables
+* Use the HTML `<table>` element to define a table
+* Use the HTML `<tr>` element to define a table row
+* Use the HTML `<td>` element to define a table data
+* Use the HTML `<th>` element to define a table heading
+* Use the HTML `<caption>` element to define a table caption
+* Use the CSS border property to define a border
+* Use the CSS border-collapse property to collapse cell borders
+* Use the CSS padding property to add padding to cells
+* Use the CSS text-align property to align cell text
+* Use the CSS border-spacing property to set the spacing between cells
+* Use the `colspan `attribute to make a cell span many columns
+* Use the `rowspan `attribute to make a cell span many rows
+* Use the id attribute to uniquely define one table
+
+***
+### HTML Lists
+> * `<ul>`	Defines an unordered list
+> * `<ol>`	Defines an ordered list
+> * `<li>`	Defines a list item
+> * `<dl>`	Defines a description list
+> * `<dt>`	Defines a term in a description list
+> * `<dd>`	Describes the term in a description list
+* Use the HTML <ul> element to define an unordered list
+* Use the CSS list-style-type property to define the list item marker
+     *  _disc	Sets the list item marker to a bullet (default)_
+     *  _circle	Sets the list item marker to a circle_
+     *  _square	Sets the list item marker to a square_
+     *  _none	The list items will not be marked_
+* Use the HTML <li> element to define a list item
+* Lists can be nested
+* List items can contain other HTML elements
+* Use the CSS property float:left to display a list horizontally
+* The type attribute of the `<ol>` tag, defines the type of the list item marker
+    1. type="1"	The list items will be numbered with numbers (default)
+    1. type="A"	The list items will be numbered with uppercase letters
+    1. type="a"	The list items will be numbered with lowercase letters
+    1. type="I"	The list items will be numbered with uppercase roman numbers
+    1. type="i"	The list items will be numbered with lowercase roman numbers
+
+***
+### HTML Block and Inline Elements
+* There are two display values: block and inline
+* A block-level element always starts on a new line and takes up the full width available
+* An inline element does not start on a new line and it only takes up as much width as necessary
+* The `<div>` element is a block-level and is often used as a container for other HTML elements
+* The `<span>` element is an inline container used to mark up a part of a text, or a part of a document
+* inline ele: `<a><abbr><acronym><b><bdo><big><br><button><cite><code><dfn><em><i><img><input><kbd><label><map><object><output><q><samp><script><select><small><span><strong><sub><sup><textarea><time><tt><var>`
+*Block ele: `<address><article><aside><blockquote><canvas><dd><div><dl><dt><fieldset><figcaption><figure><footer><form><h1>-<h6><header><hr><li><main><nav><noscript><ol><p><pre><section><table><tfoot><ul><video>`
+
+***
+### HTML class Attribute
+* The HTML class attribute specifies one or more class names for an element
+* Classes are used by CSS and JavaScript to select and access specific elements
+* The class attribute can be used on any HTML element
+* The class name is case sensitive
+* Different HTML elements can point to the same class name
+* JavaScript can access elements with a specific class name with the `getElementsByClassName() `method
+
+***
+### HTML id Attribute
+* The id attribute is used to specify a unique id for an HTML element
+* The value of the id attribute must be unique within the HTML document
+* The id attribute is used by CSS and JavaScript to style/select a specific element
+* The value of the id attribute is case sensitive
+* The id attribute is also used to create HTML bookmarks
+* JavaScript can access an element with a specific id with the `getElementById()` method
+
+***
+### HTML Iframes

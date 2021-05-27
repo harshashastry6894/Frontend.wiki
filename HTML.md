@@ -150,3 +150,5 @@
    1. _blank - Opens the document in a new window or tab_
    1. _parent - Opens the document in the parent frame_
    1. _top - Opens the document in the full body of the window_
+* Use the `<img>` element (inside `<a>`) to use an image as a link
+* Use the mailto: scheme inside the href attribute to create a link that opens the user's email program
